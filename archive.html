@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="green">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archive — Web Programming | Abubakir Yakubov</title>
+<meta name="description" content="Complete index of every exercise in the web programming archive: 12 modules, 61 artifacts, HTML, CSS, JavaScript, APIs and audits.">
+<meta name="author" content="Abubakir Yakubov">
+<meta name="theme-color" content="#060f0a">
+<script>
+  try {
+    var saved = localStorage.getItem("phosphor-theme");
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/retro.css">
+</head>
+<body>
+<a class="skip" href="#main">skip to content</a>
+<div class="crt" aria-hidden="true"></div>
+
+<header class="topbar">
+  <p class="topbar__id"><span class="dot" aria-hidden="true"></span>abubakir@yakubov:~/web-programming/archive</p>
+  <nav class="topbar__nav" aria-label="Primary">
+    <a href="index.html">home</a>
+    <a href="archive.html" aria-current="page">archive</a>
+    <a href="https://github.com/abubakiryakubov8/web-programming-course" target="_blank" rel="noopener">source</a>
+  </nav>
+  <div class="themes" role="group" aria-label="Colour scheme">
+    <button type="button" data-set-theme="green" aria-pressed="true">green</button>
+    <button type="button" data-set-theme="amber" aria-pressed="false">amber</button>
+    <button type="button" data-set-theme="paper" aria-pressed="false">paper</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section style="padding-top:clamp(2rem,6vw,4rem)">
+    <p class="eyebrow">// full index</p>
+    <h1 class="hero__title" style="font-size:clamp(2.6rem,8vw,5rem)">Archive<em>_</em></h1>
+    <p class="archive__intro">
+      Every artifact in the course, in the order I built it. Modules are grouped by week;
+      each link opens the original exercise page in a new tab so you keep this index.
+    </p>
+
+    <div class="filter">
+      <label for="q">filter</label>
+      <input id="q" type="search" placeholder="try “api”, “form”, “accessibility”…" autocomplete="off" spellcheck="false">
+      <span class="filter__out" id="q-out" role="status" aria-live="polite">61 items</span>
+      <span class="filter__out">press <kbd>/</kbd> to search · <kbd>esc</kbd> to clear</span>
+    </div>
+  </section>
+
+  <section class="module-block" id="m-01" data-module>
+    <div class="module-block__head">
+      <h2><span>01</span>HTML basics</h2>
+      <p>headings · links · images · first profile page</p>
+      <span class="count">5 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week1/headings.html" target="_blank" rel="noopener"><span>01</span>Headings</a></li>
+      <li data-item><a href="week1/images.html" target="_blank" rel="noopener"><span>02</span>Images</a></li>
+      <li data-item><a href="week1/Navigation.html" target="_blank" rel="noopener"><span>03</span>Navigation</a></li>
+      <li data-item><a href="week1/profile_page.html" target="_blank" rel="noopener"><span>04</span>Profile page</a></li>
+      <li data-item><a href="week1/week1.html" target="_blank" rel="noopener"><span>05</span>Recipe page</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-02" data-module>
+    <div class="module-block__head">
+      <h2><span>02</span>Semantic HTML</h2>
+      <p>document structure · grouping · figures · ARIA</p>
+      <span class="count">8 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week2/01_html_structure.html" target="_blank" rel="noopener"><span>01</span>Document structure</a></li>
+      <li data-item><a href="week2/grouping_content.html" target="_blank" rel="noopener"><span>02</span>Grouping content</a></li>
+      <li data-item><a href="week2/figures_and_metadata.html" target="_blank" rel="noopener"><span>03</span>Figures &amp; metadata</a></li>
+      <li data-item><a href="week2/text_semantics.html" target="_blank" rel="noopener"><span>04</span>Inline text semantics</a></li>
+      <li data-item><a href="week2/interactive_and_aria.html" target="_blank" rel="noopener"><span>05</span>Interactive &amp; ARIA</a></li>
+      <li data-item><a href="week2/exercises_basic.html" target="_blank" rel="noopener"><span>06</span>Practical exercises I</a></li>
+      <li data-item><a href="week2/exercises_interactive.html" target="_blank" rel="noopener"><span>07</span>Practical exercises II</a></li>
+      <li data-item><a href="week2/semantic_portfolio_project.html" target="_blank" rel="noopener"><span>08</span>Semantic layout project</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-03-1" data-module>
+    <div class="module-block__head">
+      <h2><span>03.1</span>CSS basics</h2>
+      <p>selectors · box model · colour · type</p>
+      <span class="count">8 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week3.1/task1.html" target="_blank" rel="noopener"><span>01</span>Selectors</a></li>
+      <li data-item><a href="week3.1/task2.html" target="_blank" rel="noopener"><span>02</span>Colour &amp; background</a></li>
+      <li data-item><a href="week3.1/task3.html" target="_blank" rel="noopener"><span>03</span>Typography</a></li>
+      <li data-item><a href="week3.1/task4.html" target="_blank" rel="noopener"><span>04</span>Box model</a></li>
+      <li data-item><a href="week3.1/task5.html" target="_blank" rel="noopener"><span>05</span>Borders &amp; spacing</a></li>
+      <li data-item><a href="week3.1/task6.html" target="_blank" rel="noopener"><span>06</span>Links &amp; lists</a></li>
+      <li data-item><a href="week3.1/task7.html" target="_blank" rel="noopener"><span>07</span>Profile card</a></li>
+      <li data-item><a href="week3.1/task8.html" target="_blank" rel="noopener"><span>08</span>Mini portfolio</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-03-2" data-module>
+    <div class="module-block__head">
+      <h2><span>03.2</span>Advanced CSS</h2>
+      <p>layout · components · states</p>
+      <span class="count">8 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week3.2/task1.html" target="_blank" rel="noopener"><span>01</span>Layout I</a></li>
+      <li data-item><a href="week3.2/task2.html" target="_blank" rel="noopener"><span>02</span>Layout II</a></li>
+      <li data-item><a href="week3.2/task3.html" target="_blank" rel="noopener"><span>03</span>Cards</a></li>
+      <li data-item><a href="week3.2/task4.html" target="_blank" rel="noopener"><span>04</span>Navigation bar</a></li>
+      <li data-item><a href="week3.2/task5.html" target="_blank" rel="noopener"><span>05</span>Profile component</a></li>
+      <li data-item><a href="week3.2/task6.html" target="_blank" rel="noopener"><span>06</span>Hero section</a></li>
+      <li data-item><a href="week3.2/task7.html" target="_blank" rel="noopener"><span>07</span>Feature grid</a></li>
+      <li data-item><a href="week3.2/task8.html" target="_blank" rel="noopener"><span>08</span>Full page</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-04" data-module>
+    <div class="module-block__head">
+      <h2><span>04</span>JavaScript &amp; the DOM</h2>
+      <p>events · state · class toggling · filtering</p>
+      <span class="count">4 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week4/E1.html" target="_blank" rel="noopener"><span>01</span>Click counter</a></li>
+      <li data-item><a href="week4/E2.html" target="_blank" rel="noopener"><span>02</span>Dark mode toggle</a></li>
+      <li data-item><a href="week4/E3.html" target="_blank" rel="noopener"><span>03</span>Live to-do list</a></li>
+      <li data-item><a href="week4/E4.html" target="_blank" rel="noopener"><span>04</span>Live search filter</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-05" data-module>
+    <div class="module-block__head">
+      <h2><span>05</span>JavaScript basics</h2>
+      <p>types · functions · loops · conditionals</p>
+      <span class="count">2 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week5/js-basics.html" target="_blank" rel="noopener"><span>01</span>Language basics</a></li>
+      <li data-item><a href="week5/counter.html" target="_blank" rel="noopener"><span>02</span>Counter</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-06" data-module>
+    <div class="module-block__head">
+      <h2><span>06</span>Working with APIs</h2>
+      <p>fetch · JSON · loading &amp; error states</p>
+      <span class="count">6 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week6/01_random_joke_api.html" target="_blank" rel="noopener"><span>01</span>Random joke API</a></li>
+      <li data-item><a href="week6/02_jsonplaceholder_api.html" target="_blank" rel="noopener"><span>02</span>JSONPlaceholder</a></li>
+      <li data-item><a href="week6/03_open_meteo_weather_api.html" target="_blank" rel="noopener"><span>03</span>Open-Meteo weather</a></li>
+      <li data-item><a href="week6/04_random_user_api.html" target="_blank" rel="noopener"><span>04</span>Random user</a></li>
+      <li data-item><a href="week6/05_pokeapi_pokemon.html" target="_blank" rel="noopener"><span>05</span>PokéAPI</a></li>
+      <li data-item><a href="week6/06_rest_countries_api.html" target="_blank" rel="noopener"><span>06</span>REST Countries</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-07" data-module>
+    <div class="module-block__head">
+      <h2><span>07</span>Book search</h2>
+      <p>project · debounce · cover images · empty states</p>
+      <span class="count">1 item</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week7/booksearch.html" target="_blank" rel="noopener"><span>01</span>Open Library search</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-08-1" data-module>
+    <div class="module-block__head">
+      <h2><span>08.1</span>Forms</h2>
+      <p>native validation · attributes · CSS states</p>
+      <span class="count">4 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week8.1/ex_1.html" target="_blank" rel="noopener"><span>01</span>Login form</a></li>
+      <li data-item><a href="week8.1/ex_2.html" target="_blank" rel="noopener"><span>02</span>Validation attributes</a></li>
+      <li data-item><a href="week8.1/ex_3.html" target="_blank" rel="noopener"><span>03</span>CSS valid / invalid</a></li>
+      <li data-item><a href="week8.1/homework.html" target="_blank" rel="noopener"><span>04</span>Registration form</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-08-2" data-module>
+    <div class="module-block__head">
+      <h2><span>08.2</span>Validation API</h2>
+      <p>validity · setCustomValidity · live messages</p>
+      <span class="count">7 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week8.2/ex_1.html" target="_blank" rel="noopener"><span>01</span>novalidate</a></li>
+      <li data-item><a href="week8.2/ex_2.html" target="_blank" rel="noopener"><span>02</span>preventDefault on submit</a></li>
+      <li data-item><a href="week8.2/ex_3.html" target="_blank" rel="noopener"><span>03</span>The input event</a></li>
+      <li data-item><a href="week8.2/ex_4.html" target="_blank" rel="noopener"><span>04</span>The Validity API</a></li>
+      <li data-item><a href="week8.2/ex_5.html" target="_blank" rel="noopener"><span>05</span>setCustomValidity()</a></li>
+      <li data-item><a href="week8.2/ex_6.html" target="_blank" rel="noopener"><span>06</span>aria-describedby</a></li>
+      <li data-item><a href="week8.2/homework.html" target="_blank" rel="noopener"><span>07</span>Upgraded form</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-09" data-module>
+    <div class="module-block__head">
+      <h2><span>09</span>Accessibility</h2>
+      <p>wcag audit · before / after · screenshots</p>
+      <span class="count">4 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week9/accessibility-task.html" target="_blank" rel="noopener"><span>01</span>Audit report</a></li>
+      <li data-item><a href="week9/before/index.html" target="_blank" rel="noopener"><span>02</span>Original page</a></li>
+      <li data-item><a href="week9/screenshots/accessibility_before.png" target="_blank" rel="noopener"><span>03</span>Before (png)</a></li>
+      <li data-item><a href="week9/screenshots/accessibility_after.png" target="_blank" rel="noopener"><span>04</span>After (png)</a></li>
+    </ul>
+  </section>
+
+  <section class="module-block" id="m-09-2" data-module>
+    <div class="module-block__head">
+      <h2><span>09.2</span>Performance</h2>
+      <p>load cost · render blocking · layout shift</p>
+      <span class="count">4 items</span>
+    </div>
+    <ul class="grid-links">
+      <li data-item><a href="week9.2/performance-task.html" target="_blank" rel="noopener"><span>01</span>Performance report</a></li>
+      <li data-item><a href="week9.2/before/index.html" target="_blank" rel="noopener"><span>02</span>Original page</a></li>
+      <li data-item><a href="week9.2/screenshots/performance_before.png" target="_blank" rel="noopener"><span>03</span>Before (png)</a></li>
+      <li data-item><a href="week9.2/screenshots/performance_after.png" target="_blank" rel="noopener"><span>04</span>After (png)</a></li>
+    </ul>
+  </section>
+
+  <p class="empty" id="q-empty" hidden>nothing matched — try another term, or press esc to reset</p>
+
+</main>
+
+<footer class="site-foot">
+  <div class="site-foot__row">
+    <p>© <span data-year>2026</span> Abubakir Yakubov · MIT</p>
+    <p>local time <time class="clock" data-clock datetime="">--:--:--</time></p>
+  </div>
+  <div class="site-foot__row" style="margin-top:.75rem">
+    <ul>
+      <li><a href="index.html">home</a></li>
+      <li><a href="https://github.com/abubakiryakubov8/web-programming-course" target="_blank" rel="noopener">source</a></li>
+      <li><a href="https://github.com/abubakiryakubov8" target="_blank" rel="noopener">github</a></li>
+    </ul>
+    <p>hand-coded · no frameworks</p>
+  </div>
+</footer>
+
+<script src="assets/js/retro.js"></script>
+</body>
+</html>
