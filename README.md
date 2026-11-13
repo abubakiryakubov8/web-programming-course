@@ -6,7 +6,7 @@ A retro-terminal archive of my web programming coursework — twelve modules of 
 HTML, CSS and JavaScript, from the first heading tag to a full accessibility and performance
 audit. No frameworks, no build step, no dependencies.
 
-**Author:** Abubakir Yakubov · [github.com/abubakiryakubov8](https://github.com/abubakiryakubov8)
+**Author:** Abubakir Yakubov · ID 202537291 · [github.com/abubakiryakubov8](https://github.com/abubakiryakubov8)
 
 ## Structure
 
