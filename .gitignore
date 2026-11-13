@@ -1,0 +1,21 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Dependencies (not used here, but keeps the repo clean if tooling is added)
+node_modules/
+
+# Local environment
+.env
+.env.local
