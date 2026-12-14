@@ -1,5 +1,5 @@
 /* PHOSPHOR — small helpers, no dependencies.
-   Author: Abubakir Yakubov */
+   Author: ABUBAKIR YAKUBOV */
 
 (function () {
   "use strict";
@@ -70,8 +70,11 @@
 
       blocks.forEach(function (block) {
         var local = 0;
+        var head = block.querySelector(".module-block__head");
+        var meta = head ? head.textContent.toLowerCase() : "";
         block.querySelectorAll("[data-item]").forEach(function (item) {
-          var hit = !term || item.textContent.toLowerCase().indexOf(term) !== -1;
+          var hit = !term || meta.indexOf(term) !== -1 ||
+            item.textContent.toLowerCase().indexOf(term) !== -1;
           item.hidden = !hit;
           if (hit) local += 1;
         });
